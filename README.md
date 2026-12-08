@@ -26,5 +26,6 @@
 
 - 微信：p102918
 - Telegram：[@Lyle1515](https://t.me/Lyle1515)
+- X：[@nasu_ads](https://x.com/nasu_ads)
 
 教程对你有帮助的话，欢迎点个 Star ⭐
