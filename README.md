@@ -1,0 +1,30 @@
+# 你好，我是大黑茄子 👋
+
+专注 **Meta（Facebook）广告**：企业户开户、广告代投、主页直播速推，主要服务东南亚出海商家。
+
+这里整理了我日常帮客户开户、投放、处理封号时积累的实操经验，持续更新。
+
+## 📚 教程
+
+| 仓库 | 内容 |
+| --- | --- |
+| [Meta 广告新手入门教程](https://github.com/MAXADS88/meta-ads-guide) | 系统入门：资产结构、企业户开户、法人认证、直播速推 |
+| [Facebook 实操技巧合集](https://github.com/MAXADS88/Facebook) | 零散问题的解决方法：验证弹窗、权限、主页设置等 |
+
+**最新更新**
+
+- [01 Meta 广告资产名词解释](https://github.com/MAXADS88/meta-ads-guide/blob/main/01-Meta广告资产名词解释.md)
+- [02 企业户开户与法人认证流程（2026 新规）](https://github.com/MAXADS88/meta-ads-guide/blob/main/02-企业户开户与法人认证流程.md)
+
+## 🤝 可以找我做什么
+
+- 企业户开户指导（含法人支付宝认证协助）
+- 广告代投 / 主页直播速推
+- 一对一投放陪跑
+
+## 📮 联系方式
+
+- 微信：p102918
+- Telegram：[@Lyle1515](https://t.me/Lyle1515)
+
+教程对你有帮助的话，欢迎点个 Star ⭐
