@@ -22,6 +22,15 @@
 - 广告代投 / 主页直播速推
 - 一对一投放陪跑
 
+## 🌐 在这些平台找到我
+
+| 平台 | 账号 |
+| --- | --- |
+| 知乎 | [大黑茄子](https://www.zhihu.com/people/62-12-52-31/posts) |
+| B站 | [大黑茄子](https://space.bilibili.com/3494354490493424) |
+| X | [@nasu_ads](https://x.com/nasu_ads) |
+| GitHub | [MAXADS88](https://github.com/MAXADS88) |
+
 ## 📮 联系方式
 
 - 微信：p102918
