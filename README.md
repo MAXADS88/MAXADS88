@@ -15,6 +15,7 @@
 
 - [01 Meta 广告资产名词解释](https://github.com/MAXADS88/meta-ads-guide/blob/main/01-Meta广告资产名词解释.md)
 - [02 企业户开户与法人认证流程（2026 新规）](https://github.com/MAXADS88/meta-ads-guide/blob/main/02-企业户开户与法人认证流程.md)
+- [03 主页直播速推：怎么看有没有、推不了怎么办](https://github.com/MAXADS88/meta-ads-guide/blob/main/03-主页直播速推.md)
 
 ## 🤝 可以找我做什么
 
