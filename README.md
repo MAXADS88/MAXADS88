@@ -8,7 +8,7 @@
 
 | 仓库 | 内容 |
 | --- | --- |
-| [Meta 广告新手入门教程](https://github.com/MAXADS88/meta-ads-guide) | 系统入门：资产结构、企业户开户、法人认证、直播速推、BM 搭建、公共主页、个人号安全 |
+| [Meta 广告新手入门教程](https://github.com/MAXADS88/meta-ads-guide) | 系统入门：资产结构、企业户开户、法人认证、直播速推、BM 搭建、公共主页、个人号安全、企业户下户 |
 | [Facebook 实操技巧合集](https://github.com/MAXADS88/Facebook) | 零散问题的解决方法：验证弹窗、权限、主页设置等 |
 
 **最新更新**
@@ -19,6 +19,7 @@
 - [04 BM 创建与人员权限：新建 BM、查 BM ID、邀请成员](https://github.com/MAXADS88/meta-ads-guide/blob/main/04-BM创建与人员权限.md)
 - [05 公共主页：创建主页、邀请管理员（电脑端 + 手机端）](https://github.com/MAXADS88/meta-ads-guide/blob/main/05-公共主页创建与管理员.md)
 - [06 个人号安全与防封：注册信息、双重验证、日常防盗](https://github.com/MAXADS88/meta-ads-guide/blob/main/06-个人号安全与防封.md)
+- [07 企业户下户后：绑 BM、分配权限、充值](https://github.com/MAXADS88/meta-ads-guide/blob/main/07-企业户下户后绑BM分权限充值.md)
 
 ## 🤝 可以找我做什么
 
