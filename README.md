@@ -13,15 +13,15 @@
 
 **最新更新**
 
-- [01 Meta 广告资产名词解释](https://github.com/MAXADS88/meta-ads-guide/blob/main/01-Meta广告资产名词解释.md)
-- [02 企业户开户与法人认证流程（2026 新规）](https://github.com/MAXADS88/meta-ads-guide/blob/main/02-企业户开户与法人认证流程.md)
-- [03 主页直播速推：怎么看有没有、推不了怎么办](https://github.com/MAXADS88/meta-ads-guide/blob/main/03-主页直播速推.md)
-- [04 BM 创建与人员权限：新建 BM、查 BM ID、邀请成员](https://github.com/MAXADS88/meta-ads-guide/blob/main/04-BM创建与人员权限.md)
-- [05 公共主页：创建主页、邀请管理员（电脑端 + 手机端）](https://github.com/MAXADS88/meta-ads-guide/blob/main/05-公共主页创建与管理员.md)
-- [06 个人号安全与防封：注册信息、双重验证、日常防盗](https://github.com/MAXADS88/meta-ads-guide/blob/main/06-个人号安全与防封.md)
-- [07 企业户下户后：绑 BM、分配权限、充值](https://github.com/MAXADS88/meta-ads-guide/blob/main/07-企业户下户后绑BM分权限充值.md)
-- [08 资产被封怎么申诉：广告账户、BM、个人号、主页](https://github.com/MAXADS88/meta-ads-guide/blob/main/08-资产被封怎么申诉.md)
-- [09 账户花费上限与付款问题：限额、预算、扣费](https://github.com/MAXADS88/meta-ads-guide/blob/main/09-账户花费上限与付款问题.md)
+- [01 Facebook 广告新手必懂：个人号、BM、广告账户、公共主页、像素是什么？有什么区别](https://github.com/MAXADS88/meta-ads-guide/blob/main/01-Meta广告资产名词解释.md)
+- [02 Meta（Facebook）企业户怎么开？OE 开户流程 + 法人支付宝认证（2026 新规）](https://github.com/MAXADS88/meta-ads-guide/blob/main/02-企业户开户与法人认证流程.md)
+- [03 Facebook 主页怎么开直播速推？没有速推按钮、推不了怎么办（2026）](https://github.com/MAXADS88/meta-ads-guide/blob/main/03-主页直播速推.md)
+- [04 Facebook BM 怎么创建？BM ID 在哪看、怎么邀请成员和分配权限](https://github.com/MAXADS88/meta-ads-guide/blob/main/04-BM创建与人员权限.md)
+- [05 Facebook 公共主页怎么创建？怎么添加管理员（电脑端 + 手机端）](https://github.com/MAXADS88/meta-ads-guide/blob/main/05-公共主页创建与管理员.md)
+- [06 Facebook 个人号怎么防封？双重验证设置教程 + 日常防盗](https://github.com/MAXADS88/meta-ads-guide/blob/main/06-个人号安全与防封.md)
+- [07 Facebook 企业户下户后怎么用？绑定 BM、分配权限、充值、查余额](https://github.com/MAXADS88/meta-ads-guide/blob/main/07-企业户下户后绑BM分权限充值.md)
+- [08 Facebook 广告账户被封怎么申诉？BM、个人号、公共主页被停用怎么办](https://github.com/MAXADS88/meta-ads-guide/blob/main/08-资产被封怎么申诉.md)
+- [09 Facebook 广告突然停了、有余额不花钱怎么办？花费限额与预算详解](https://github.com/MAXADS88/meta-ads-guide/blob/main/09-账户花费上限与付款问题.md)
 
 ## 🤝 可以找我做什么
 
