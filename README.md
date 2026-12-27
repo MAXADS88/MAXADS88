@@ -8,7 +8,7 @@
 
 | 仓库 | 内容 |
 | --- | --- |
-| [Meta 广告新手入门教程](https://github.com/MAXADS88/meta-ads-guide) | 系统入门：资产结构、企业户开户、法人认证、直播速推、BM 搭建、公共主页、个人号安全、企业户下户、资产被封申诉 |
+| [Meta 广告新手入门教程](https://github.com/MAXADS88/meta-ads-guide) | 系统入门：资产结构、企业户开户、法人认证、直播速推、BM 搭建、公共主页、个人号安全、企业户下户、资产被封申诉、花费上限与付款 |
 | [Facebook 实操技巧合集](https://github.com/MAXADS88/Facebook) | 零散问题的解决方法：验证弹窗、权限、主页设置等 |
 
 **最新更新**
@@ -21,6 +21,7 @@
 - [06 个人号安全与防封：注册信息、双重验证、日常防盗](https://github.com/MAXADS88/meta-ads-guide/blob/main/06-个人号安全与防封.md)
 - [07 企业户下户后：绑 BM、分配权限、充值](https://github.com/MAXADS88/meta-ads-guide/blob/main/07-企业户下户后绑BM分权限充值.md)
 - [08 资产被封怎么申诉：广告账户、BM、个人号、主页](https://github.com/MAXADS88/meta-ads-guide/blob/main/08-资产被封怎么申诉.md)
+- [09 账户花费上限与付款问题：限额、预算、扣费](https://github.com/MAXADS88/meta-ads-guide/blob/main/09-账户花费上限与付款问题.md)
 
 ## 🤝 可以找我做什么
 
