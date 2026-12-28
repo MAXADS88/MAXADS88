@@ -8,7 +8,7 @@
 
 | 仓库 | 内容 |
 | --- | --- |
-| [Meta 广告新手入门教程](https://github.com/MAXADS88/meta-ads-guide) | 系统入门：资产结构、企业户开户、法人认证、直播速推、BM 搭建、公共主页、个人号安全、企业户下户、资产被封申诉、花费上限与付款 |
+| [Meta 广告新手入门教程](https://github.com/MAXADS88/meta-ads-guide) | 系统入门：资产结构、企业户开户、法人认证、直播速推、BM 搭建、公共主页、个人号安全、企业户下户、资产被封申诉、花费上限与付款、广告结构 |
 | [Facebook 实操技巧合集](https://github.com/MAXADS88/Facebook) | 零散问题的解决方法：验证弹窗、权限、主页设置等 |
 
 **最新更新**
@@ -22,6 +22,7 @@
 - [07 Facebook 企业户下户后怎么用？绑定 BM、分配权限、充值、查余额](https://github.com/MAXADS88/meta-ads-guide/blob/main/07-企业户下户后绑BM分权限充值.md)
 - [08 Facebook 广告账户被封怎么申诉？BM、个人号、公共主页被停用怎么办](https://github.com/MAXADS88/meta-ads-guide/blob/main/08-资产被封怎么申诉.md)
 - [09 Facebook 广告突然停了、有余额不花钱怎么办？花费限额与预算详解](https://github.com/MAXADS88/meta-ads-guide/blob/main/09-账户花费上限与付款问题.md)
+- [10 Facebook 广告系列、广告组、广告有什么区别？广告结构一篇讲清](https://github.com/MAXADS88/meta-ads-guide/blob/main/10-广告系列广告组广告的区别.md)
 
 ## 🤝 可以找我做什么
 
