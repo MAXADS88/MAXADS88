@@ -8,7 +8,7 @@
 
 | 仓库 | 内容 |
 | --- | --- |
-| [Meta 广告新手入门教程](https://github.com/MAXADS88/meta-ads-guide) | 系统入门：资产结构、企业户开户、法人认证、直播速推、BM 搭建、公共主页、个人号安全、企业户下户、资产被封申诉、花费上限与付款、广告结构、消息广告、受众设置、版位选择 |
+| [Meta 广告新手入门教程](https://github.com/MAXADS88/meta-ads-guide) | 系统入门：资产结构、企业户开户、法人认证、直播速推、BM 搭建、公共主页、个人号安全、企业户下户、资产被封申诉、花费上限与付款、广告结构、消息广告、受众设置、版位选择、学习期与预算 |
 | [Facebook 实操技巧合集](https://github.com/MAXADS88/Facebook) | 零散问题的解决方法：验证弹窗、权限、主页设置等 |
 
 **最新更新**
@@ -26,6 +26,7 @@
 - [11 Facebook 消息广告怎么设置？消息互动广告教程 + 客户不回消息怎么办](https://github.com/MAXADS88/meta-ads-guide/blob/main/11-消息广告怎么设置.md)
 - [12 Facebook 广告受众怎么设置？兴趣词怎么选、选项消失了怎么办](https://github.com/MAXADS88/meta-ads-guide/blob/main/12-广告受众怎么设置.md)
 - [13 Facebook 广告版位怎么选？版位控制没了怎么办](https://github.com/MAXADS88/meta-ads-guide/blob/main/13-广告版位怎么选.md)
+- [14 Facebook 广告学习期数据不足怎么办？什么时候加预算、什么时候关](https://github.com/MAXADS88/meta-ads-guide/blob/main/14-学习阶段与预算调整.md)
 
 ## 🤝 可以找我做什么
 
